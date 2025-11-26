@@ -20,7 +20,7 @@ A clean, executive-level Profit & Loss dashboard that answers critical finance q
 <img width="1350" height="742" alt="Profit   Loss Dashboard" src="https://github.com/user-attachments/assets/0dff2cba-07cc-4364-b062-99cf07f3e1f6" />
 
 ## Data Source
-
+<a href=https://github.com/GeharaRathnayake/Profit-Loss-Dashboard/blob/main/3-Income%20Statement%20(CM%20%26%20YTD).xlsx>Data Excel Sheet</a>
 
 ## Dashboard Visualizations (Fully Interactive)
 
